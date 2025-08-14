@@ -1,0 +1,98 @@
+#companylogo {
+  width: 100%;     /* full width */
+  height: auto;    /* keep aspect ratio */
+  display: block;  /* remove default inline gap */
+}
+
+.solar-banner {
+    background-image: url("pictures/solar\ panel\ company.jpg");
+    background-size: cover;
+    background-position: center;
+    height: 200px;
+    /* increase this if you want it taller */
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    position: relative;
+    border-radius: ;
+}
+
+.button-group {
+    display: flex;
+    gap: 20px;
+}
+
+.button-group button {
+    padding: 12px 20px;
+    font-size: 16px;
+    background-color: white;
+    border: 1px solid #ccc;
+    cursor: pointer;
+}
+
+.hero {
+    background-color: #2a6172;
+    color: white;
+    padding: 60px 20px;
+    text-align: center;
+}
+
+.big-text {
+    display: inline-block;
+    height: 200px;
+    width: 300px;
+    border: 1px dotted;
+
+}
+
+nav {
+    display: flex;
+}
+
+.hometab {
+    display: flex;
+    flex: 1;
+    width: 100px;
+    padding: 10px;
+    background-color: orange;
+    text-align: center;
+}
+
+.hometab:hover {
+    background-color: red;
+}
+
+body {
+    background-image: url(pictures/homewithsolarpanel.jpg);
+}
+
+#tag,
+.big-text {
+    color: white
+}
+
+#hero-section {
+    color: white;
+}
+
+.hero-container {
+    display: flex;
+    /* puts them side by side */
+    gap: 30px;
+    /* space between the columns */
+    max-width: 1200px;
+    /* keep it from stretching too wide */
+    margin: auto;
+    /* center on page */
+    padding: 20px;
+}
+
+.hero-column {
+    flex: 1;
+    /* make each column take equal space */
+    /* optional: semi-transparent bg for readability */
+    padding: 20px;
+    border-radius: 10px;
+    background-color: #084456;
+    opacity: ;
+}
